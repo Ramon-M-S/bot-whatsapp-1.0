@@ -1,0 +1,38 @@
+{
+    "saudacao": {
+        "palavras": ["oi", "olá", "ola", "e aí", "eae", "bom dia", "boa tarde", "boa noite"],
+        "resposta": "Olá! 👋 Bem-vindo ao atendimento. Como posso ajudar?\n\nDigite *ajuda* para ver as opções."
+    },
+    "horario": {
+        "palavras": ["horario", "horário", "funcionamento", "aberto", "atendimento", "hora"],
+        "resposta": "⏰ Atendemos de segunda a sexta, das 9h às 18h.\nSábados das 9h às 12h."
+    },
+    "endereco": {
+        "palavras": ["endereco", "endereço", "local", "onde fica", "onde", "fica"],
+        "resposta": "📍 Rua das Flores, 123 - Centro\nSão Paulo/SP - CEP 01000-000"
+    },
+    "preco": {
+        "palavras": ["preco", "preço", "valor", "custo", "quanto custa", "quanto", "preços"],
+        "resposta": "💰 Nossos serviços:\n• Consulta simples: R$ 50\n• Consulta completa: R$ 120\n\nQuer agendar? Digite *agendar*."
+    },
+    "contato": {
+        "palavras": ["contato", "telefone", "email", "falar", "falar com"],
+        "resposta": "📞 (11) 99999-9999\n✉️ atendimento@exemplo.com"
+    },
+    "agendar": {
+        "palavras": ["agendar", "marcar", "consulta", "agendamento", "quero agendar"],
+        "resposta": "📅 Para agendar, me informe:\n1. Dia preferido\n2. Horário\n3. Tipo de consulta (simples/completa)\n\nOu ligue para (11) 99999-9999."
+    },
+    "atendente": {
+        "palavras": ["atendente", "pessoa", "humano", "falar com alguém", "não é bot"],
+        "resposta": "👤 Estou encaminhando você para um atendente humano. Por favor, aguarde um momento..."
+    },
+    "ajuda": {
+        "palavras": ["ajuda", "help", "opcoes", "opções", "menu", "comandos"],
+        "resposta": "🆘 *O que posso fazer:*\n\n• Ver *horário* de funcionamento\n• Consultar *preços*\n• Saber o *endereço*\n• Falar com *atendente*\n• *Agendar* consulta\n• Ver *contato*\n\nDigite uma das palavras em *negrito*!"
+    },
+    "promocao": {
+    "palavras": ["promoção", "promocao", "desconto", "oferta"],
+    "resposta": "🎉 Promoção atual: 20% OFF na primeira consulta!"
+    }
+}
