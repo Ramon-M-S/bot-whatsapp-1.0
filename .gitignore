@@ -1,0 +1,45 @@
+# ============================================
+# NODE.JS / GATEWAY
+# ============================================
+gateway/node_modules/
+gateway/sessao/
+gateway/package-lock.json
+gateway/.wwebjs_auth/
+gateway/.wwebjs_cache/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# ============================================
+# JAVA / BACKEND
+# ============================================
+backend-java/target/
+backend-java/.mvn/
+backend-java/mvnw
+backend-java/mvnw.cmd
+backend-java/*.jar
+backend-java/*.war
+
+# IDEs
+.idea/
+*.iml
+*.class
+.project
+.classpath
+.settings/
+
+# ============================================
+# GERAL
+# ============================================
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+
+# Banco de dados local
+*.db
+*.sqlite
+*.h2.db
